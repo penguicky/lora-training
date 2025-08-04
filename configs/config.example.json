@@ -1,0 +1,9 @@
+{
+  "GCS_DEVELOPER_KEY": "adfhgdfidfyidfhdf",
+  "GCS_CX": "0sdhsjdgshjgf9",
+  "deepdanbooru_model": "./models/deepdanbooru_model",
+  "force_terminal": "iTerm2",
+  "dedup_min_width": 512,
+  "dedup_min_height": 512,
+  "dedup_strict": true
+}

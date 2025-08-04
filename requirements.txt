@@ -1,0 +1,25 @@
+# Core ML dependencies
+numpy<2.0
+tensorflow==2.14.0
+tensorflow-io==0.34.0
+jax==0.4.13
+jaxlib==0.4.13
+
+# Computer Vision
+torch==2.2.2
+torchvision==0.17.2
+ultralytics==8.1.27
+opencv-python==4.9.0.80
+pillow==10.3.0
+matplotlib==3.9.0
+
+# Utilities
+tqdm==4.66.2
+InquirerPy==0.3.4
+imagehash==4.3.1
+
+# Image downloading
+google_images_search==1.4.7  # downgraded, 1.4.6 has broken metadata
+
+# Deduplication (safe, no C++ build)
+# imagededup removed since it failed on macOS ARM
